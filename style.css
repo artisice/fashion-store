@@ -1,0 +1,50 @@
+body {
+    background-color: rgb(230, 240, 255);
+    font-family: Arial, sans-serif;
+}
+
+ul.menu {
+    list-style: none;
+    padding: 0;
+}
+
+ul.menu li {
+    display: inline;
+    margin-right: 15px;
+}
+
+ul.menu a {
+    text-decoration: none;
+    color: rgb(20, 60, 150);
+    font-size: 18px;
+    font-weight: bold;
+}
+
+.product-title {
+    color: black;
+    font-size: 18px;
+    font-weight: 400;
+    background-color: rgb(220, 220, 220);
+    padding: 5px;
+}
+
+.short-description {
+    color: rgb(80, 80, 80);
+    font-size: 14px;
+    font-style: italic;
+    line-height: 16px;
+}
+
+.full-description {
+    color: rgb(40, 40, 40);
+    font-size: 16px;
+    font-weight: 400;
+    line-height: 24px;
+    text-align: left;
+}
+
+.features {
+    list-style-image: url("https://lirp.cdn-website.com/e4989ee8/dms3rep/multi/opt/checkmark-35px-1920w.png");
+    color: rgb(0, 0, 120);
+    font-size: 15px;
+}

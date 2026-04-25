@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <link rel="stylesheet" href="style.css">
+    <meta charset="UTF-8">
+    <title>Каталог - Fashion Store</title>
+</head>
+<body>
+
+<!-- Меню -->
+<ul class="menu">
+    <li><a href="index.html">Главная</a></li>
+    <li><a href="catalog.html">Каталог</a></li>
+</ul>
+
+<hr>
+
+<h1>Каталог</h1>
+
+<br>
+
+<hr>
+
+<h2>Фильтр</h2>
+
+<select id="filter">
+    <option value="all">Все</option>
+    <option value="tshirt">Футболки</option>
+    <option value="jacket">Куртки</option>
+</select>
+
+<div class="product" data-price="1000" data-category="tshirt">
+    <img src="https://cdn1.ozone.ru/s3/multimedia-1-w/c600/7396706516.jpg" width="300">
+    <p><a href="product.html">Футболка Basic</a></p>
+    <button class="add-to-cart">Добавить в корзину</button>
+</div>
+
+<div class="product" data-price="3000" data-category="jacket">
+    <img src="https://www.foroffice.ru/upload/iblock/f4f/02898312_2_1000x1000.jpg" width="300">
+    <p>Куртка</p>
+    <button class="add-to-cart">Добавить в корзину</button>
+</div>
+
+<h2>Корзина</h2>
+<div id="cart"></div>
+<p id="total">Итого: 0</p>
+
+<button id="clear">Очистить корзину</button>
+<button id="pay">Оплатить</button>
+
+<footer>
+    <p>&copy; Все права защищены</p>
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>
